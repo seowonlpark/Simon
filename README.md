@@ -1,2 +1,5 @@
-# Simon
-Implemented a two-player Simon memory game in Verilog using an FSM-based RTL design. Separated control and datapath logic to manage pattern storage, playback, input validation, and game-mode transitions, and verified correctness through simulation and testbenches.
+- Designed and implemented a two-player Simon memory game in Verilog using a modular RTL architecture
+- Modeled gameplay behavior with a controller finite-state machine and a separate datapath to handle storage, sequencing, and comparisons
+- Implemented pattern validation logic and managed transitions across input, playback, repeat, and done modes
+- Stored and replayed sequences of player-generated patterns using on-chip memory
+- Verified correctness through modular testbenches and full-system simulations
